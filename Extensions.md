@@ -76,3 +76,96 @@ Result:
 `Hello World`
 <br/>
 `cHello Worldc`
+
+# IEnumerable\<T>
+
+## IsNullOrEmpty
+
+Indicates whether the specified collection is `null` or contains no elements.
+
+### Example
+
+```
+IEnumerable<int> collection = null;
+Console.WriteLine(collection.IsNullOrEmpty());
+
+IEnumerable<int> collectionTwo = new List<int>();
+Console.WriteLine(collectionTwo.IsNullOrEmpty());
+```
+
+Result:
+
+`True`
+<br/>
+`True`
+
+## GetFinalIndexNumber
+
+Gets the zero-based index number of the last element in the collection, or -1 if the collection is empty.
+
+### Example
+
+```
+IEnumerable<int> collection = new List<int>();
+Console.WriteLine(collection.GetFinalIndexNumber());
+
+IEnumerable<int> collectionTwo = new List<int>() { 1, 2, 3 };
+Console.WriteLine(collectionTwo.GetFinalIndexNumber());
+```
+
+Result:
+
+`-1`
+<br/>
+`2`
+
+## ToObservableCollection
+
+Creates a new `ObservableCollection` reference from the collection.
+
+### Example
+
+```
+IEnumerable<int> collection = new List<int>() { 1, 2, 3 };
+ObservableCollection observable = collection.ToObservableCollection();
+```
+
+## GetTotalPages
+
+`GetTotalPages(int resultsPerPage)`
+
+Gets the total number of pages for paginating this collection, based on the specified maximum results per page.
+
+### Example
+
+```
+IEnumerable<int> collection = new List<int>() { 1, 2, 3 };
+Console.WriteLine(collection.GetTotalPages(2));
+```
+
+Result:
+
+`2`
+
+## GetPage
+
+`GetPage(int page, int resultsPerPage)`
+
+Gets the elements in the collection pertaining to the specified page number and maximum results per page.
+
+### Exceptions
+* `ArgumentException`: `page` was less than 1.
+
+### Example
+
+```
+IEnumerable<int> collection = new List<int>() { 1, 2, 3 };
+foreach(int number in collection.GetPage(1, 2))
+     Console.WriteLine(number);
+```
+
+Result:
+
+`1`
+<br/>
+`2`
