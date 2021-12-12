@@ -4,6 +4,8 @@ Namespace: `MShortt.NET.Helpers.Extensions`.
 
 ## ToUserFriendlyString
 
+`string ToUserFriendlyString`
+
 Returns a "Yes" or "No" `string` depending on whether the `bool` is true or false, respectively.
 
 ### Example
@@ -20,6 +22,8 @@ Result:
 # Nullables
 
 ## IsNotNullAndHasValue
+
+`bool IsNotNullAndHasValue`
 
 Evaluates if the `Nullable` is not `null` and has the specified value. <b>The `Nullable` will be boxed by this call</b>.
 
@@ -53,7 +57,7 @@ Result:
 
 ## TrimIfNotNullOrEmpty
 
-`TrimIfNotNullOrEmpty(params char[] trimchars)`
+`string TrimIfNotNullOrEmpty(params char[] trimchars)`
 
 Trims all leading and trailing white space characters from the `string` if it is not `null` or empty. If character arguments are provided, leading and trailing occurrences of these `char`s will be trimmed instead.
 
@@ -81,6 +85,8 @@ Result:
 
 ## IsNullOrEmpty
 
+`bool IsNullOrEmpty<T>`
+
 Indicates whether the specified collection is `null` or contains no elements.
 
 ### Example
@@ -100,6 +106,8 @@ Result:
 `True`
 
 ## GetFinalIndexNumber
+
+`int GetFinalIndexNumber<T>`
 
 Gets the zero-based index number of the last element in the collection, or -1 if the collection is empty.
 
@@ -121,6 +129,8 @@ Result:
 
 ## ToObservableCollection
 
+`ObservableCollection<T> IsNullOrEmpty<T>`
+
 Creates a new `ObservableCollection` reference from the collection.
 
 ### Example
@@ -132,7 +142,7 @@ ObservableCollection observable = collection.ToObservableCollection();
 
 ## GetTotalPages
 
-`GetTotalPages(int resultsPerPage)`
+`long GetTotalPages<T>(int resultsPerPage)`
 
 Gets the total number of pages for paginating this collection, based on the specified maximum results per page.
 
@@ -149,7 +159,7 @@ Result:
 
 ## GetPage
 
-`GetPage(int page, int resultsPerPage)`
+`IEnumerable<T> GetPage<T>(int page, int resultsPerPage)`
 
 Gets the elements in the collection pertaining to the specified page number and maximum results per page.
 
