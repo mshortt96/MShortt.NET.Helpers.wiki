@@ -1,3 +1,5 @@
+Namespace: `MShortt.NET.Helpers.Constants`.
+
 # WhiteSpaceConstant
 Provides centralized representations of a single white space character.
 
