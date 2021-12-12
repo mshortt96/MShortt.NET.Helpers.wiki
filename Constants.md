@@ -9,12 +9,7 @@ Provides centralized representations of a single white space character.
 
 ## Example
 
-```
-using MShortt.NET.Helpers.Constants;
-//Some code...
-Console.WriteLine($"Hello{WhiteSpaceConstant.Char}World");
-//Some code...
-```
+`Console.WriteLine($"Hello{WhiteSpaceConstant.Char}World");`
 
 Result:
 `Hello World`
