@@ -1,4 +1,4 @@
-Namespace: `MShortt.Helpers.Exceptions`
+Namespace: `MShortt.NET.Helpers.Exceptions`
 
 # NullEmptyWhiteSpaceException
 An `Exception` that can be thrown when a `string` is `null`, empty or just white space. Inherits `System.ArgumentException`.
