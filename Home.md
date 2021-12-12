@@ -5,3 +5,7 @@ MShortt.NET.Helpers is a simple, lightweight .NET C# library that contains a num
 As new helpers are created during my professional and recreational time, I will evaluate whether they fit with this library's scope and incorporate them in future versions if so.
 
 This wiki serves as the documentation for the library.
+
+# Technical Info
+
+The library has been built using Visual Studio. The unit test project utilizes NUnit and whatever the most recent versions of .NET Core and C# -- starting with 6 and 10, respectively -- are available during active development.
