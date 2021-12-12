@@ -1,4 +1,4 @@
-### Thank you for looking at MShortt.NET.Helpers!
+_**Thank you for looking at MShortt.NET.Helpers!**_
 
 MShortt.NET.Helpers is a simple, lightweight .NET C# library that contains a number of helpers I have created over the past couple of years to speed up development and improve the readability of code. It is compatible with any flavour of .NET, with its only dependency being .NET Standard 2.0 minimum.
 
