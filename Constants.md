@@ -12,4 +12,5 @@ Provides centralized representations of a single white space character.
 `Console.WriteLine($"Hello{WhiteSpaceConstant.Char}World");`
 
 Result:
+
 `Hello World`
