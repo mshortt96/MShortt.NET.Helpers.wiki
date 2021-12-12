@@ -48,3 +48,31 @@ Result:
 `Oh No!`
 <br/>
 `Yay!`
+
+# Strings
+
+## TrimIfNotNullOrEmpty
+
+`TrimIfNotNullOrEmpty(params char[] trimchars)`
+
+Trims all leading and trailing white space characters from the `string` if it is not `null` or empty. If character arguments are provided, leading and trailing occurrences of these `char`s will be trimmed instead.
+
+### Example
+
+```
+string a = "  Hello World  "
+Console.WriteLine(a.TrimIfNotNullOrEmpty());
+
+string b = "abcHelloWorldabc";
+Console.WriteLine(a.TrimIfNotNullOrEmpty('a', 'b'));
+
+//Will not throw a NullArgumentException.
+string c = null;
+Console.WriteLine(c.TrimIfNotNullOrEmpty());
+```
+
+Result:
+
+`Hello World`
+<br/>
+`cHello Worldc`
