@@ -64,7 +64,7 @@ Trims all leading and trailing white space characters from the `string` if it is
 ### Example
 
 ```
-string a = "  Hello World  "
+string a = "  Hello World  ";
 Console.WriteLine(a.TrimIfNotNullOrEmpty());
 
 string b = "abcHelloWorldabc";
@@ -88,7 +88,7 @@ Trims all leading and trailing white space characters from the string, and repla
 ### Example
 
 ```
-string value = "     Hello    World     "
+string value = "     Hello    World     ";
 Console.WriteLine(value.RemoveRedundantSpacing());
 ```
 
