@@ -83,6 +83,8 @@ Result:
 
 ## RemoveRedundantSpacing
 
+`string RemoveRedundantSpacing`
+
 Trims all leading and trailing white space characters from the `string`, and replaces instances of double spacing, triple spacing, etc. with a single space.
 
 ### Example
