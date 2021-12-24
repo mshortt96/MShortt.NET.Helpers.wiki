@@ -6,6 +6,10 @@ As new helpers are created during my professional and recreational time, I will 
 
 This wiki serves as the documentation for the library.
 
+# Documentation Versioning
+
+If a feature of this library has a "(vx.x.x >=)" suffix on its name in the wiki, this means the feature is only available in that version of the library and greater.
+
 # Technical Info
 
 The library has been built using Visual Studio. The unit test project utilizes NUnit and targets .NET 6 minimum.
