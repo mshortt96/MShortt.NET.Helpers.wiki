@@ -14,6 +14,6 @@ For the library's complete version history, including additions and breaking cha
 
 # Technical Info
 
-The library has been built using Visual Studio. The unit test project utilizes NUnit and targets .NET 6 minimum.
+The library has been built using Visual Studio. The unit test project utilizes NUnit and targets .NET Core.
 
 All of the library's code has been written by me. This is an explicit project rule as it is partly meant to serve as a small demo reel of my .NET abilities. Nothing has been plagiarized or copy-pasted from coding articles, Stack Overflow, projects created by others, etc. Any similarities are genuinely coincidential.
