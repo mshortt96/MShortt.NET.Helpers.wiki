@@ -31,7 +31,7 @@ An `Exception` that can be thrown when a data query yields no results.
 IEnumerable<User> allUsers = await GetAllUsers();
 
 IEnumerable<User> usersOverThirty = allUsers.Where(user => user.Age > 30)
-if(matchingUsers.Count() == 0)
+if(usersOverThirty.Count() == 0)
      throw new NoResultsException();
 ```
 
