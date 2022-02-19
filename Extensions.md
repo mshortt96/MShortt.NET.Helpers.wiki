@@ -207,8 +207,10 @@ Result:
 ## GetPage
 
 `static IEnumerable<T> GetPage<T>(int page, int resultsPerPage)`
+<br/>
+`static IEnumerable<T> GetPage<T>(Pagination pagination)` (v2.0.0 >=)
 
-Gets the elements in the collection pertaining to the specified page number and maximum results per page.
+Gets the elements in the collection pertaining to the specified page number and maximum results per page. From v2.0.0 onwards, an overload exists that allows these parameters to be passed via a [Pagination](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Data#Pagination-v200-) object.
 
 ### Exceptions
 * `ArgumentOutOfRangeException`: `page` or `resultsPerPage` was less than 1.
