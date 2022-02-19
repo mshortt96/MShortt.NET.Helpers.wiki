@@ -13,9 +13,10 @@ A tuple of two int values (`ValueTuple<int, int>` or `(int, int)`) can implicitl
 ```
 int pageNumber = 5;
 int resultsPerPage = 10;
+Pagination paginationData = new(pageNumber, resultsPerPage);
 
-Pagination paginationViaConstructor = new(pageNumber, resultsPerPage);
-Pagination paginationViaTuple = (pageNumber, resultsPerPage);
+//A database query method that has its pagination parameters encapsulated in a Pagination object
+var queryResult = await GetUsersFromDatabase(paginationData);
 ```
 
 ## GetTotalPages
