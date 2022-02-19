@@ -8,6 +8,16 @@ The class contains two `int` properties, `Page` and `ResultsPerPage`. Both prope
 
 A tuple of two int values (`ValueTuple<int, int>` or `(int, int)`) can implicitly cast to the class, with the two values undergoing the same validation mentioned above.
 
+### Example
+
+```
+int pageNumber = 5;
+int resultsPerPage = 10;
+
+Pagination paginationViaConstructor = new(pageNumber, resultsPerPage);
+Pagination paginationViaTuple = (pageNumber, resultsPerPage);
+```
+
 ## GetTotalPages
 
 `static int GetTotalPages(int totalItems, int itemsPerPage)`
