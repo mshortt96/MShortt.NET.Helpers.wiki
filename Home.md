@@ -6,9 +6,11 @@ As new helpers are created during my professional and recreational time, I will 
 
 This wiki serves as the documentation for the library.
 
-# Documentation Versioning
+# Versioning
 
-If a feature of this library has a "(vx.x.x >=)" suffix on its name in the wiki, this means the feature is only available in that version of the library and greater.
+If something in this wiki has a "(vx.x.x >=)" tag next to it (such as "v2.0.0 >="), it means the feature in question is only available in that specified version of the library and greater.
+
+For the library's complete version history, including additions and breaking changes per release, view the [Releases](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Releases) page.
 
 # Technical Info
 
