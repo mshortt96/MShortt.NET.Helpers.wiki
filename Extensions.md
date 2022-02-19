@@ -4,7 +4,7 @@ Namespace: `MShortt.NET.Helpers.Extensions`.
 
 ## ToUserFriendlyString
 
-`string ToUserFriendlyString`
+`static string ToUserFriendlyString`
 
 Returns a "Yes" or "No" `string` depending on whether the `bool` is true or false, respectively.
 
@@ -23,7 +23,7 @@ Result:
 
 ## IsNotNullAndHasValue
 
-`bool IsNotNullAndHasValue`
+`static bool IsNotNullAndHasValue`
 
 Evaluates if the `Nullable` is not `null` and has the specified value. <b>The `Nullable` will be boxed by this call</b>.
 
@@ -57,7 +57,7 @@ Result:
 
 ## TrimIfNotNullOrEmpty
 
-`string TrimIfNotNullOrEmpty(params char[] trimchars)`
+`static string TrimIfNotNullOrEmpty(params char[] trimchars)`
 
 Trims all leading and trailing white space characters from the `string` if it is not `null` or empty. If character arguments are provided, leading and trailing occurrences of these `char`s will be trimmed instead.
 
@@ -83,7 +83,7 @@ Result:
 
 ## RemoveRedundantSpacing
 
-`string RemoveRedundantSpacing`
+`static string RemoveRedundantSpacing`
 
 Trims all leading and trailing white space characters from the `string`, and replaces instances of double spacing, triple spacing, etc. with a single space.
 
@@ -102,7 +102,7 @@ Result:
 
 ## IsNullOrEmpty
 
-`bool IsNullOrEmpty<T>`
+`static bool IsNullOrEmpty<T>`
 
 Indicates whether the specified collection is `null` or contains no elements.
 
@@ -122,9 +122,36 @@ Result:
 <br/>
 `True`
 
+## IsNotNullAndHasAny (v2.0.0 >=)
+
+`static bool IsNotNullAndHasAny<T>([Func<T, bool> predicate = null])`
+
+The basic functionality of this extension is the inverse of `IsNullOrEmpty`, indicating whether the specified collection is not `null` and contains at least one element. A predicate may be provided to instead check if the collection is not `null` and contains at least one element that matches a condition.
+
+### Example
+
+```
+IEnumerable<int> collection = null;
+Console.WriteLine(collection.IsNotNullAndHasAny());
+
+IEnumerable<int> collectionTwo = new List<int>();
+Console.WriteLine(collectionTwo.IsNotNullAndHasAny());
+
+IEnumerable<int> collectionThree = new List<int>() { 1, 2, 3 };
+Console.WriteLine(collectionThree.IsNotNullAndHasAny(number => number > 2));
+```
+
+Result:
+
+`False`
+<br/>
+`False`
+<br/>
+`True`
+
 ## GetFinalIndexNumber
 
-`int GetFinalIndexNumber<T>`
+`static int GetFinalIndexNumber<T>`
 
 Gets the zero-based index number of the last element in the collection, or -1 if the collection is empty.
 
@@ -146,7 +173,7 @@ Result:
 
 ## ToObservableCollection
 
-`ObservableCollection<T> IsNullOrEmpty<T>`
+`static ObservableCollection<T> IsNullOrEmpty<T>`
 
 Creates a new `ObservableCollection` reference from the collection.
 
@@ -159,9 +186,12 @@ ObservableCollection observable = collection.ToObservableCollection();
 
 ## GetTotalPages
 
-`long GetTotalPages<T>(int resultsPerPage)`
+`static int GetTotalPages<T>(int resultsPerPage)`
 
 Gets the total number of pages for paginating this collection, based on the specified maximum results per page.
+
+### Exceptions
+* `ArgumentOutOfRangeException`: `resultsPerPage` was less than 1.
 
 ### Example
 
@@ -176,12 +206,12 @@ Result:
 
 ## GetPage
 
-`IEnumerable<T> GetPage<T>(int page, int resultsPerPage)`
+`static IEnumerable<T> GetPage<T>(int page, int resultsPerPage)`
 
 Gets the elements in the collection pertaining to the specified page number and maximum results per page.
 
 ### Exceptions
-* `ArgumentException`: `page` was less than 1.
+* `ArgumentOutOfRangeException`: `page` or `resultsPerPage` was less than 1.
 
 ### Example
 
