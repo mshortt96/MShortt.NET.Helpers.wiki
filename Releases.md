@@ -1,13 +1,30 @@
-# 1.1.x
+# 2.x
+
+## 2.0.0
+
+### Additions
+* [Pagination](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Data#pagination-v200-)
+* [GetPage](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#getpage) `IEnumerable<T>` extension overload that takes a `Pagination` object
+* [IsNotNullAndHasAny](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#isnotnullandhasany-v200-) `IEnumerable<T>` extension
+* [NoResultsException](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#noresultsexception-v200-)
+* [MultipleResultsException](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#multipleresultsexception-v200-)
+
+### Breaking Changes
+* [GetTotalPages](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#gettotalpages) `IEnumerable<T>` extension now returns `int` instead of `long`
+* GetPage `IEnumerable<T>` extension now throws an `ArgumentOutOfRange` exception instead of `ArgumentException` when the `page` parameter is less than 1
+* GetPage and GetTotalPages `IEnumerable<T>` extensions now throw an exception if their `resultsPerPage` parameters are less than 1
+
+# 1.x
 
 ## 1.1.1
 
-Added the `UnixTimeStampConverter` and its associated items.
+### Additions
+* [UnixTimeStampConverter](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Converters#unixtimestampconverter-v111-)
 
 ## 1.1.0
 
-Long story short, I don't consider 1.1.0 to exist. It was almost immediately unlisted from NuGet after release (before any downloads, luckily!) as I realized there was a nasty, uncaught oversight with the `UnixTimeStampConverter`, which was the focus of the release. This was fixed in 1.1.1 and it now works as intended!
+Long story short, I don't consider 1.1.0 to exist. It was almost immediately unlisted from NuGet after release (before any downloads, luckily!) as I realized there was a nasty, uncaught oversight with the `UnixTimeStampConverter`, which was the focus of the release. This was fixed in 1.1.1.
 
-# 1.0.0
+## 1.0.0
 
 Initial release
