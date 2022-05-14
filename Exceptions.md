@@ -1,10 +1,29 @@
 Namespace: `MShortt.NET.Helpers.Exceptions`
 
+# NullEmptyException
+
+`NullEmptyException([string paramName = null], [Exception innerException = null])`
+
+An `Exception` that can be thrown when a string or collection argument is null or empty. Inherits `System.ArgumentException`.
+
+## Example
+
+```
+if(people == null || !people.Any())
+     throw new NullEmptyException(nameof(people));
+```
+
+Result:
+```
+Run-time exception (line 10): Cannot be null or empty.
+Parameter name: people
+```
+
 # NullEmptyWhiteSpaceException
 
 `NullEmptyWhiteSpaceException([string paramName = null], [Exception innerException = null])`
 
-An `Exception` that can be thrown when a `string` is `null`, empty or just white space. Inherits `System.ArgumentException`.
+An `Exception` that can be thrown when a `string` argument is `null`, empty or just white space. Inherits `System.ArgumentException`.
 
 ## Example
 
