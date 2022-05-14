@@ -100,6 +100,28 @@ Result:
 
 # IEnumerable\<T>
 
+## Except (v3.0.0 >=)
+
+`static bool Except<T>(T itemToExclude, [IEqualityComparer<T> equalityComparer = null])`
+
+Returns a new collection with all instances of the given item removed. If no Equality Comparer is provided, equality checking will default to being either value-based or reference-based depending on the type.
+
+### Example
+
+```
+IEnumerable<int> collection = new int[] { 1, 2, 3 };
+IEnumerable<int> anotherCollection = collection.Except(1);
+
+foreach(int number in anotherCollection)
+     Console.WriteLine(number);
+```
+
+Result:
+
+`2`
+<br/>
+`3`
+
 ## IsNullOrEmpty
 
 `static bool IsNullOrEmpty<T>`
@@ -228,3 +250,46 @@ Result:
 `1`
 <br/>
 `2`
+
+# Type
+
+## IsConcreteClass (v2.0.0 >=)
+
+`static bool IsConcreteClass`
+
+Indicates if the `Type` is a concrete class; that is, a class that is not marked as `abstract`.
+
+### Example
+
+```
+public abstract class MyClass { }
+Console.WriteLine(typeof(MyClass).IsConcreteClass());
+```
+
+Result:
+
+`false`
+
+## GetInheritanceTree (v3.0.0 >=)
+
+`static IEnumerable<Type> GetInheritanceTree([bool excludeInterfaces = false], [Func<Type, bool> predicate = null)]`
+
+Traverses the `Type`'s inheritance tree and returns all of its parent `Type`s, optionally filtering out interfaces and/or `Type`s that do match a given predicate. 
+
+If no parents are found, an empty collection is returned.
+
+### Example
+
+```
+public class MyClass : MyInterface { }
+public interface MyInterface { }
+
+foreach(Type parent in typeof(MyClass).GetInheritanceTree())
+     Console.WriteLine(parent.Name);
+```
+
+Result:
+
+`MyInterface`
+<br/>
+`object`
