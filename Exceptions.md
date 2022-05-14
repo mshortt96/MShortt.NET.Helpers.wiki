@@ -1,6 +1,6 @@
 Namespace: `MShortt.NET.Helpers.Exceptions`
 
-# NullEmptyException
+# NullEmptyException (v3.0.0 >=)
 
 `NullEmptyException([string paramName = null], [Exception innerException = null])`
 
