@@ -262,21 +262,28 @@ Indicates if the `Type` is a concrete class; that is, a class that is not marked
 ### Example
 
 ```
-public abstract class MyClass { }
-Console.WriteLine(typeof(MyClass).IsConcreteClass());
+public class MyConcreteClass { }
+public abstract class MyAbstractClass { }
+public interface MyInterface { }
+
+Console.WriteLine(typeof(MyConcreteClass).IsConcreteClass());
+Console.WriteLine(typeof(MyAbstractClass).IsConcreteClass());
+Console.WriteLine(typeof(MyInterface).IsConcreteClass());
 ```
 
 Result:
 
+`true`
+<br/>
+`false`
+<br/>
 `false`
 
 ## GetInheritanceTree (v3.0.0 >=)
 
 `static IEnumerable<Type> GetInheritanceTree([bool excludeInterfaces = false], [Func<Type, bool> predicate = null)]`
 
-Traverses the `Type`'s inheritance tree and returns all of its parent `Type`s, optionally filtering out interfaces and/or `Type`s that do match a given predicate. 
-
-If no parents are found, an empty collection is returned.
+Traverses the `Type`'s inheritance tree and returns all of its parent `Type`s, optionally filtering out interfaces and/or `Type`s that do match a given predicate. If no parents are found, an empty collection is returned.
 
 ### Example
 
