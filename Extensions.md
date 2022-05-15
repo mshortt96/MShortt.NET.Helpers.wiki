@@ -104,7 +104,7 @@ Result:
 
 `static bool Except<T>(T itemToExclude, [IEqualityComparer<T> equalityComparer = null])`
 
-Returns a new collection with all instances of the given item removed. If no `IEqualityComparer<T>` is provided, equality checking will default to being either value-based or reference-based depending on the type.
+Returns a new collection with all instances of the given item removed. If no `IEqualityComparer<T>` is provided, equality checking will default to being either value-based or reference-based depending on the `Type`.
 
 ### Example
 
