@@ -251,7 +251,7 @@ Result:
 <br/>
 `2`
 
-# Type
+# Types
 
 ## IsConcreteClass (v2.0.0 >=)
 
