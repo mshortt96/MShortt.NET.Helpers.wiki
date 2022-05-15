@@ -18,6 +18,6 @@ The library has been built using Visual Studio. The unit test project utilizes N
 
 # Originality
 
-I hate being a copy-paste coder and it makes me uncomfortable when others do it. The vast majority of this library's code is original. In the small number of cases where I have consciously took inspiration from an approach seen in a forum, book or article, the code has been studied and modified to the point where I understand how it works and can consider it to be (somewhat) original. Nothing has been taken from commercial products and any similarities to such are genuinely coincidential. 
+I hate being a copy-paste coder and it makes me uncomfortable when others do it. The vast majority of this library's code was written "in-the-moment" and not taken from online articles, Stack Overflow, etc. In the small number of cases where I have consciously took approaches demonstrated by others, the code has been studied and modified to the point where I understand how it works and can consider it to be (somewhat) original. Nothing has been taken from commercial products and any similarities to such are coincidential. 
 
-TL;DR: Please don't send lawyers after me or call me a cowboy if you find similarities to stuff already out there. I'm not that guy.
+TL;DR: Please don't send lawyers after me or call me a cowboy if you find matches to stuff already out there. I am genuinely not that guy.
