@@ -21,6 +21,7 @@
 * [Pagination](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Data#pagination-v200-)
 * [GetPage](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#getpage) `IEnumerable<T>` extension overload that takes a `Pagination` object
 * [IsNotNullAndHasAny](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#isnotnullandhasany-v200-) `IEnumerable<T>` extension
+* [IsConcreteClass](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#isconcreteclass-v200-) `Type` extension
 * [NoResultsException](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#noresultsexception-v200-)
 * [MultipleResultsException](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#multipleresultsexception-v200-)
 
