@@ -4,7 +4,7 @@ Namespace: `MShortt.NET.Helpers.Data`.
 
 `Pagination(int page, int resultsPerPage)`
 
-`Pagination` is a simple class designed to encapsulate the data and validation surrounding paging operations. Because it is a `class` and not a `struct`, you can use a `null` reference to convey optional pagination and create subclasses if needsbe.
+`Pagination` is a simple class designed to encapsulate the data and validation surrounding paging operations. Because it is a class and not a struct, you can use a `null` reference to convey optional pagination in method arguments, and create subclasses for more specialized implementations if needsbe.
 
 The class contains two `int` properties, `Page` and `ResultsPerPage`. Both properties, either through assignment or object construction, must be given values that are greater than zero otherwise an `ArgumentOutOfRangeException` will be thrown. The parameterless constructor initializes an object with both properties set to 1.
 
