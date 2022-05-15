@@ -20,4 +20,4 @@ The library has been built using Visual Studio. The unit test project utilizes N
 
 I hate being a copy-paste coder and it makes me uncomfortable when others do it. The vast, vast majority of the library's code has been thought of and written by me. In the very small number of cases where I am using an approach seen in a forum, book or article, the code has been studied and modified to the point where I understand how it works and can consider it to be (somewhat) original work. Nothing has been taken from commercial products and any similarities to such are genuinely coincidential. 
 
-TL;DR: Please don't send lawyers after me or call me a cowboy if you find similarities. I'm not that guy.
+TL;DR: Please don't send lawyers after me or call me a cowboy if you find similarities to stuff already out there. I'm not that guy.
