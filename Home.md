@@ -12,8 +12,12 @@ If something in this wiki has a "(vx.x.x >=)" tag next to it (such as "v2.0.0 >=
 
 For the library's complete version history, including additions and breaking changes per release, view the [Releases](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Releases) page.
 
-# Technical Info & Originality
+# Technical Info
 
 The library has been built using Visual Studio. The unit test project utilizes NUnit and targets .NET Core.
 
-The vast majority of the library's code has been thought of and written by me. In a very small number of cases, inspiration may have been taken from solutions seen online or in books; such code has been studied and modified enough to the point where I understand how it works and can consider it to be (somewhat) original work. Any code that is a 1:1 match to someone else's work is genuinely coincidential (or they have used my approach!) so please don't scream at me.
+# Originality
+
+I hate being a copy-paste coder and it makes me uncomfortable when others do it. The vast, vast majority of the library's code has been thought of and written by me. In the very small number of cases where I am using an approach seen in a forum, book or article, the code has been studied and modified to the point where I understand how it works and can consider it to be (somewhat) original work. Nothing has been taken from commercial products and any similarities to such are genuinely coincidential. 
+
+TL;DR: Please don't send lawyers after me or call me a cowboy if you find similarities. I'm not that guy.
