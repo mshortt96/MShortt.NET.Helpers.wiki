@@ -16,4 +16,4 @@ For the library's complete version history, including additions and breaking cha
 
 The library has been built using Visual Studio. The unit test project utilizes NUnit and targets .NET Core.
 
-All of the library's code has been written by me. This is an explicit project rule as it is partly meant to serve as a small demo reel of my .NET abilities. Nothing has been plagiarized or copy-pasted from coding articles, Stack Overflow, projects created by others, etc. Any similarities are genuinely coincidential.
+The vast majority of the library's code has been thought of and written by me. In a very small number of cases, inspiration may have been taken from solutions seen online or in books; such code has been studied and modified enough to the point where I understand how it works and can consider it to be (somewhat) original work. Any code that is a 1:1 match to someone else's work is genuinely coincidential (or they have used my approach!)
