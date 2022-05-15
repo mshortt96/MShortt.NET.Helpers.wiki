@@ -15,9 +15,3 @@ For the library's complete version history, including additions and breaking cha
 # Technical Info
 
 The library has been built using Visual Studio. The unit test project utilizes NUnit and targets .NET Core.
-
-# Originality
-
-I hate being a copy-paste coder and it makes me uncomfortable when others do it. The vast majority of this library's code was written "in-the-moment" and not taken from online articles, Stack Overflow, etc. In the small number of cases where I have consciously took approaches demonstrated by others, the code has been studied and modified to the point where I understand how it works and can consider it to be (somewhat) original. Nothing has been taken from commercial products and any similarities to such are coincidential. 
-
-TL;DR: Please don't send lawyers after me or call me a cowboy if you find matches to stuff already out there. I am genuinely not that guy.
