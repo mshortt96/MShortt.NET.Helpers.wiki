@@ -1,3 +1,18 @@
+# 3.x
+
+## 3.0.0
+
+### Additions
+* [Except](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#except-v300-) `IEnumerable<T>` extension overload
+* [GetInheritanceTree](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Extensions#getinheritancetree-v300-) `Type` extension
+* [NullEmptyException](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#nullemptyexception-v300-)
+
+### Bugfixes
+* [NullEmptyWhiteSpaceException](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#nullemptywhitespaceexception) was not actually doing anything with its `paramName` constructor argument. It now forms part of the exception message and is used to set the `ParamName` property, as it should.
+
+### Breaking Changes
+* [MultipleResultsException's](https://github.com/mshortt96/MShortt.NET.Helpers/wiki/Exceptions#multipleresultsexception-v200-) namespace is now `MShortt.NET.Helpers.Exceptions` like all others, instead of `MShortt.NET.Helpers.Exceptions.Results`. This was an oversight during development.
+
 # 2.x
 
 ## 2.0.0
