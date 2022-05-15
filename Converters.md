@@ -57,13 +57,13 @@ TimeSpan asTimeSpan = converter.ConvertToUtcEpochTimeSpan(timeStamp, TimeStampKi
 
 ## TimeStampKind
 
-The `TimeStampKind` `enum` is passed into the conversion methods to specify the time stamp's unit of time.
+The `TimeStampKind` enum is passed into the conversion methods to specify the time stamp's unit of time.
 
 Available values: `Hours`, `Minutes`, `Seconds`, `Milliseconds`.
 
 ## UnixTimeStampConverterBase\<TTimestamp>
 
-Should you wish to create your own Unix time stamp converter, you can implement the `UnixTimeStampConverterBase<TTimestamp>` `abstract` `class`, where `TTimeStamp` is, of course, the `Type` of the time stamp representation. `ConvertToUtcDateTime` and `ConvertToUtcEpochTimeSpan` are implemented in this base class, meaning you only need to provide implementation for `ConvertToDateTimeOffset`.
+Should you wish to create your own Unix time stamp converter, you can implement the `UnixTimeStampConverterBase<TTimestamp>` base class, where `TTimeStamp` is, of course, the `Type` of the time stamp representation. `ConvertToUtcDateTime` and `ConvertToUtcEpochTimeSpan` are implemented in this base class, meaning you only need to provide implementation for `ConvertToDateTimeOffset`.
 
 ### Example
 
